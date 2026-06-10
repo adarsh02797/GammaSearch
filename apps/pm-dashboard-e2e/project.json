@@ -1,0 +1,9 @@
+{
+  "name": "pm-dashboard-e2e",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "sourceRoot": "apps/pm-dashboard-e2e/src",
+  "implicitDependencies": ["pm-dashboard"],
+  "// targets": "to see all targets run: nx show project pm-dashboard-e2e --web",
+  "targets": {}
+}
